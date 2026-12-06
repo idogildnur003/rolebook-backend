@@ -82,6 +82,17 @@
     "currency": "gp"
   },
   {
+    "id": "arrow",
+    "name": "Arrow",
+    "category": "ammunition",
+    "tags": [
+      "ammunition"
+    ],
+    "notes": "A single arrow. Typically stored in a Quiver (sold separately). After a fight, spend 1 minute to recover half the ammunition used. Weight: 1/20 lb.",
+    "cost": 5,
+    "currency": "cp"
+  },
+  {
     "id": "arrows-20",
     "name": "Arrows (20)",
     "category": "ammunition",
@@ -224,6 +235,17 @@
       "Ammunition (25/100; Needle)",
       "Loading"
     ]
+  },
+  {
+    "id": "bolt",
+    "name": "Bolt",
+    "category": "ammunition",
+    "tags": [
+      "ammunition"
+    ],
+    "notes": "A single crossbow bolt. Typically stored in a Crossbow Bolt Case (sold separately). After a fight, spend 1 minute to recover half the ammunition used. Weight: 3/40 lb.",
+    "cost": 5,
+    "currency": "cp"
   },
   {
     "id": "bolts-20",
