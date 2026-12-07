@@ -7,7 +7,7 @@
       "thrown",
       "alchemical"
     ],
-    "notes": "Replace one attack of the Attack action to throw it at a creature or object you can see within 20 ft; Dex save (DC 8 + your Dex mod + PB) or take 2d6 Acid damage. Weight: 1 lb.",
+    "notes": "When you take the Attack action, you can replace one of your attacks with throwing a vial of Acid. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d6 Acid damage. Weight: 1 lb.",
     "cost": 25,
     "currency": "gp"
   },
@@ -32,7 +32,7 @@
       "thrown",
       "alchemical"
     ],
-    "notes": "Replace one attack of the Attack action to throw it at a creature or object you can see within 20 ft; Dex save (DC 8 + your Dex mod + PB) or take 1d4 Fire damage and start burning. Weight: 1 lb.",
+    "notes": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Alchemist's Fire. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 1d4 Fire damage and start burning (see \"Rules Glossary\"). Weight: 1 lb.",
     "cost": 50,
     "currency": "gp"
   },
@@ -44,7 +44,7 @@
       "artisan",
       "ability:intelligence"
     ],
-    "notes": "Ability: Intelligence. Utilize: Identify a substance (DC 15) or start a fire (DC 15). Craft: Acid, Alchemist's Fire, Component Pouch, Oil, Paper, Perfume. Weight: 8 lb.",
+    "notes": "Ability: Intelligence\nWeight: 8 lb.\nUtilize: Identify a substance (DC 15), or start a fire (DC 15)\nCraft: Acid, Alchemist's Fire, Component Pouch, Oil, Paper, Perfume",
     "cost": 50,
     "currency": "gp"
   },
@@ -66,7 +66,7 @@
     "tags": [
       "holy-symbol"
     ],
-    "notes": "Holy Symbol: Spellcasting Focus for Clerics and Paladins. Must be worn or held. Weight: 1 lb.",
+    "notes": "A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic. A Cleric or Paladin can use a Holy Symbol as a Spellcasting Focus.\n\nThe table indicates whether a Holy Symbol needs to be held, worn, or borne on fabric (such as a tabard or banner) or a Shield.\n\nHoly Symbols\n\nSymbol Weight Cost\n\nAmulet (worn or held) 1 lb. 5 GP\n\nEmblem (borne on fabric or a Shield) — 5 GP\n\nReliquary (held) 2 lb. 5 GP Weight: 1 lb.",
     "cost": 5,
     "currency": "gp"
   },
@@ -77,20 +77,9 @@
     "tags": [
       "alchemical"
     ],
-    "notes": "Drink as a Bonus Action: Advantage on saves to avoid or end the Poisoned condition for 1 hour. Weight: —.",
+    "notes": "As a Bonus Action, you can drink a vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour. Weight: —.",
     "cost": 50,
     "currency": "gp"
-  },
-  {
-    "id": "arrow",
-    "name": "Arrow",
-    "category": "ammunition",
-    "tags": [
-      "ammunition"
-    ],
-    "notes": "A single arrow. Typically stored in a Quiver (sold separately). After a fight, spend 1 minute to recover half the ammunition used. Weight: 1/20 lb.",
-    "cost": 5,
-    "currency": "cp"
   },
   {
     "id": "arrows-20",
@@ -99,7 +88,7 @@
     "tags": [
       "ammunition"
     ],
-    "notes": "Bundle of 20. Typically stored in a Quiver (sold separately). After a fight, spend 1 minute to recover half the ammunition used. Weight: 1 lb.",
+    "notes": "Ammunition is required by a weapon that has the Ammunition property. A weapon's description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.\n\nAdventuring Gear\n\nItem Weight Cost\n\nAcid 1 lb. 25 GP\n\nAlchemist's Fire 1 lb. 50 GP\n\nAmmunition Varies Varies\n\nAntitoxin — 50 GP\n\nArcane Focus Varies Varies\n\nBackpack 5 lb. 2 GP\n\nBall Bearings 2 lb. 1 GP\n\nBarrel 70 lb. 2 GP\n\nBasket 2 lb. 4 SP\n\nBedroll 7 lb. 1 GP\n\nBell — 1 GP\n\nBlanket 3 lb. 5 SP\n\nBlock and Tackle 5 lb. 1 GP\n\nBook 5 lb. 25 GP\n\nBottle, Glass 2 lb. 2 GP\n\nBucket 2 lb. 5 CP\n\nBurglar's Pack 42 lb. 16 GP\n\nCaltrops 2 lb. 1 GP\n\nCandle — 1 CP\n\nCase, Crossbow Bolt 1 lb. 1 GP\n\nCase, Map or Scroll 1 lb. 1 GP\n\nChain 10 lb. 5 GP\n\nChest 25 lb. 5 GP\n\nClimber's Kit 12 lb. 25 GP\n\nClothes, Fine 6 lb. 15 GP\n\nClothes, Traveler's 4 lb. 2 GP\n\nComponent Pouch 2 lb. 25 GP\n\nCostume 4 lb. 5 GP\n\nCrowbar 5 lb. 2 GP\n\nDiplomat's Pack 39 lb. 39 GP\n\nDruidic Focus Varies Varies\n\nDungeoneer's Pack 55 lb. 12 GP\n\nEntertainer's Pack 58½ lb. 40 GP\n\nExplorer's Pack 55 lb. 10 GP\n\nFlask 1 lb. 2 CP\n\nGrappling Hook 4 lb. 2 GP\n\nHealer's Kit 3 lb. 5 GP\n\nHoly Symbol Varies Varies\n\nHoly Water 1 lb. 25 GP\n\nHunting Trap 25 lb. 5 GP\n\nInk — 10 GP\n\nInk Pen — 2 CP\n\nJug 4 lb. 2 CP\n\nLadder 25 lb. 1 SP\n\nLamp 1 lb. 5 SP\n\nLantern, Bullseye 2 lb. 10 GP\n\nLantern, Hooded 2 lb. 5 GP\n\nLock 1 lb. 10 GP\n\nMagnifying Glass — 100 GP\n\nManacles 6 lb. 2 GP\n\nMap — 1 GP\n\nMirror 1/2 lb. 5 GP\n\nNet 3 lb. 1 GP\n\nOil 1 lb. 1 SP\n\nPaper — 2 SP\n\nParchment — 1 SP\n\nPerfume — 5 GP\n\nPoison, Basic — 100 GP\n\nPole 7 lb. 5 CP\n\nPot, Iron 10 lb. 2 GP\n\nPotion of Healing 1/2 lb. 50 GP\n\nPouch 1 lb. 5 SP\n\nPriest's Pack 29 lb. 33 GP\n\nQuiver 1 lb. 1 GP\n\nRam, Portable 35 lb. 4 GP\n\nRations 2 lb. 5 SP\n\nRobe 4 lb. 1 GP\n\nRope 5 lb. 1 GP\n\nSack 1/2 lb. 1 CP\n\nScholar's Pack 22 lb. 40 GP\n\nShovel 5 lb. 2 GP\n\nSignal Whistle — 5 CP\n\nSpell Scroll (Cantrip) — 30 GP\n\nSpell Scroll (Level 1) — 50 GP\n\nSpikes, Iron 5 lb. 1 GP\n\nSpyglass 1 lb. 1,000 GP\n\nString — 1 SP\n\nTent 20 lb. 2 GP\n\nTinderbox 1 lb. 5 SP\n\nTorch 1 lb. 1 CP\n\nVial — 1 GP\n\nWaterskin 5 lb. (full) 2 SP\n\nAmmunition\n\nType Amount Storage Weight Cost\n\nArrows 20 Quiver 1 lb. 1 GP\n\nBolts 20 Case 1½ lb. 1 GP\n\nBullets, Firearm 10 Pouch 2 lb. 3 GP\n\nBullets, Sling 20 Pouch 1½ lb. 4 CP\n\nNeedles 50 Pouch 1 lb. 1 GP Weight: 1 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -110,7 +99,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 30 lb within 1 cubic ft. Can also serve as a saddlebag. Weight: 5 lb.",
+    "notes": "A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag. Weight: 5 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -122,7 +111,7 @@
       "musical-instrument",
       "ability:charisma"
     ],
-    "notes": "Musical instrument (each variant is a separate proficiency). Ability: Charisma. Utilize: Play a known tune (DC 10) or improvise a song (DC 15). Weight: 6 lb.",
+    "notes": "Ability: Charisma\nWeight: Varies\nUtilize: Play a known tune (DC 10), or improvise a song (DC 15)\nVariants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)\nItem Weight: 6 lb.",
     "cost": 30,
     "currency": "gp"
   },
@@ -131,7 +120,7 @@
     "name": "Ball Bearings",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Utilize action: spill them over a level 10-ft square within 10 ft. A creature entering the area for the first time on a turn makes a DC 10 Dex save or falls Prone. 10 minutes to recover. Weight: 2 lb.",
+    "notes": "As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level, 10-foot-square area within 10 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 10 Dexterity saving throw or have the Prone condition. It takes 10 minutes to recover the Ball Bearings. Weight: 2 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -142,7 +131,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 40 gallons of liquid or 4 cubic ft of dry goods. Weight: 70 lb.",
+    "notes": "A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods. Weight: 70 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -153,7 +142,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 40 lb within 2 cubic ft. Weight: 2 lb.",
+    "notes": "A Basket holds up to 40 pounds within 2 cubic feet. Weight: 2 lb.",
     "cost": 4,
     "currency": "sp"
   },
@@ -183,7 +172,7 @@
     "tags": [
       "camping"
     ],
-    "notes": "Sleeps one Small or Medium creature. While in it, you automatically succeed on saves against extreme cold. Weight: 7 lb.",
+    "notes": "A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see \"Gameplay Toolbox\"). Weight: 7 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -192,7 +181,7 @@
     "name": "Bell",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Utilize action: ring it; audible up to 60 ft away. Weight: —.",
+    "notes": "When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away. Weight: —.",
     "cost": 1,
     "currency": "gp"
   },
@@ -203,7 +192,7 @@
     "tags": [
       "camping"
     ],
-    "notes": "While wrapped in it, you have Advantage on saves against extreme cold. Weight: 3 lb.",
+    "notes": "While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see \"Gameplay Toolbox\"). Weight: 3 lb.",
     "cost": 5,
     "currency": "sp"
   },
@@ -212,7 +201,7 @@
     "name": "Block and Tackle",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Lets you hoist up to four times the weight you can normally lift. Weight: 5 lb.",
+    "notes": "A Block and Tackle allows you to hoist up to four times the weight you can normally lift. Weight: 5 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -237,24 +226,13 @@
     ]
   },
   {
-    "id": "bolt",
-    "name": "Bolt",
-    "category": "ammunition",
-    "tags": [
-      "ammunition"
-    ],
-    "notes": "A single crossbow bolt. Typically stored in a Crossbow Bolt Case (sold separately). After a fight, spend 1 minute to recover half the ammunition used. Weight: 3/40 lb.",
-    "cost": 5,
-    "currency": "cp"
-  },
-  {
     "id": "bolts-20",
     "name": "Bolts (20)",
     "category": "ammunition",
     "tags": [
       "ammunition"
     ],
-    "notes": "Bundle of 20. Typically stored in a Crossbow Bolt Case (sold separately). After a fight, spend 1 minute to recover half the ammunition used. Weight: 1½ lb.",
+    "notes": "Ammunition is required by a weapon that has the Ammunition property. A weapon's description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.\n\nAdventuring Gear\n\nItem Weight Cost\n\nAcid 1 lb. 25 GP\n\nAlchemist's Fire 1 lb. 50 GP\n\nAmmunition Varies Varies\n\nAntitoxin — 50 GP\n\nArcane Focus Varies Varies\n\nBackpack 5 lb. 2 GP\n\nBall Bearings 2 lb. 1 GP\n\nBarrel 70 lb. 2 GP\n\nBasket 2 lb. 4 SP\n\nBedroll 7 lb. 1 GP\n\nBell — 1 GP\n\nBlanket 3 lb. 5 SP\n\nBlock and Tackle 5 lb. 1 GP\n\nBook 5 lb. 25 GP\n\nBottle, Glass 2 lb. 2 GP\n\nBucket 2 lb. 5 CP\n\nBurglar's Pack 42 lb. 16 GP\n\nCaltrops 2 lb. 1 GP\n\nCandle — 1 CP\n\nCase, Crossbow Bolt 1 lb. 1 GP\n\nCase, Map or Scroll 1 lb. 1 GP\n\nChain 10 lb. 5 GP\n\nChest 25 lb. 5 GP\n\nClimber's Kit 12 lb. 25 GP\n\nClothes, Fine 6 lb. 15 GP\n\nClothes, Traveler's 4 lb. 2 GP\n\nComponent Pouch 2 lb. 25 GP\n\nCostume 4 lb. 5 GP\n\nCrowbar 5 lb. 2 GP\n\nDiplomat's Pack 39 lb. 39 GP\n\nDruidic Focus Varies Varies\n\nDungeoneer's Pack 55 lb. 12 GP\n\nEntertainer's Pack 58½ lb. 40 GP\n\nExplorer's Pack 55 lb. 10 GP\n\nFlask 1 lb. 2 CP\n\nGrappling Hook 4 lb. 2 GP\n\nHealer's Kit 3 lb. 5 GP\n\nHoly Symbol Varies Varies\n\nHoly Water 1 lb. 25 GP\n\nHunting Trap 25 lb. 5 GP\n\nInk — 10 GP\n\nInk Pen — 2 CP\n\nJug 4 lb. 2 CP\n\nLadder 25 lb. 1 SP\n\nLamp 1 lb. 5 SP\n\nLantern, Bullseye 2 lb. 10 GP\n\nLantern, Hooded 2 lb. 5 GP\n\nLock 1 lb. 10 GP\n\nMagnifying Glass — 100 GP\n\nManacles 6 lb. 2 GP\n\nMap — 1 GP\n\nMirror 1/2 lb. 5 GP\n\nNet 3 lb. 1 GP\n\nOil 1 lb. 1 SP\n\nPaper — 2 SP\n\nParchment — 1 SP\n\nPerfume — 5 GP\n\nPoison, Basic — 100 GP\n\nPole 7 lb. 5 CP\n\nPot, Iron 10 lb. 2 GP\n\nPotion of Healing 1/2 lb. 50 GP\n\nPouch 1 lb. 5 SP\n\nPriest's Pack 29 lb. 33 GP\n\nQuiver 1 lb. 1 GP\n\nRam, Portable 35 lb. 4 GP\n\nRations 2 lb. 5 SP\n\nRobe 4 lb. 1 GP\n\nRope 5 lb. 1 GP\n\nSack 1/2 lb. 1 CP\n\nScholar's Pack 22 lb. 40 GP\n\nShovel 5 lb. 2 GP\n\nSignal Whistle — 5 CP\n\nSpell Scroll (Cantrip) — 30 GP\n\nSpell Scroll (Level 1) — 50 GP\n\nSpikes, Iron 5 lb. 1 GP\n\nSpyglass 1 lb. 1,000 GP\n\nString — 1 SP\n\nTent 20 lb. 2 GP\n\nTinderbox 1 lb. 5 SP\n\nTorch 1 lb. 1 CP\n\nVial — 1 GP\n\nWaterskin 5 lb. (full) 2 SP\n\nAmmunition\n\nType Amount Storage Weight Cost\n\nArrows 20 Quiver 1 lb. 1 GP\n\nBolts 20 Case 1½ lb. 1 GP\n\nBullets, Firearm 10 Pouch 2 lb. 3 GP\n\nBullets, Sling 20 Pouch 1½ lb. 4 CP\n\nNeedles 50 Pouch 1 lb. 1 GP Weight: 1½ lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -263,7 +241,7 @@
     "name": "Book",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Fiction or nonfiction. Consulting an accurate nonfiction Book on its topic gives +5 to Int (Arcana, History, Nature, or Religion) checks about that topic. Weight: 5 lb.",
+    "notes": "A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic. Weight: 5 lb.",
     "cost": 25,
     "currency": "gp"
   },
@@ -274,7 +252,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 1½ pints. Weight: 2 lb.",
+    "notes": "A Glass Bottle holds up to 1½ pints. Weight: 2 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -312,7 +290,7 @@
       "artisan",
       "ability:intelligence"
     ],
-    "notes": "Ability: Intelligence. Utilize: Detect a poisoned drink (DC 15) or identify alcohol (DC 10). Craft: Antitoxin. Weight: 9 lb.",
+    "notes": "Ability: Intelligence\nWeight: 9 lb.\nUtilize: Detect poisoned drink (DC 15), or identify alcohol (DC 10)\nCraft: Antitoxin",
     "cost": 20,
     "currency": "gp"
   },
@@ -323,7 +301,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to ½ cubic ft. Weight: 2 lb.",
+    "notes": "A Bucket holds up to half a cubic foot of contents. Weight: 2 lb.",
     "cost": 5,
     "currency": "cp"
   },
@@ -334,7 +312,7 @@
     "tags": [
       "ammunition"
     ],
-    "notes": "Bundle of 10. Typically stored in a Pouch (sold separately). After a fight, spend 1 minute to recover half the ammunition used. Weight: 2 lb.",
+    "notes": "Ammunition is required by a weapon that has the Ammunition property. A weapon's description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.\n\nAdventuring Gear\n\nItem Weight Cost\n\nAcid 1 lb. 25 GP\n\nAlchemist's Fire 1 lb. 50 GP\n\nAmmunition Varies Varies\n\nAntitoxin — 50 GP\n\nArcane Focus Varies Varies\n\nBackpack 5 lb. 2 GP\n\nBall Bearings 2 lb. 1 GP\n\nBarrel 70 lb. 2 GP\n\nBasket 2 lb. 4 SP\n\nBedroll 7 lb. 1 GP\n\nBell — 1 GP\n\nBlanket 3 lb. 5 SP\n\nBlock and Tackle 5 lb. 1 GP\n\nBook 5 lb. 25 GP\n\nBottle, Glass 2 lb. 2 GP\n\nBucket 2 lb. 5 CP\n\nBurglar's Pack 42 lb. 16 GP\n\nCaltrops 2 lb. 1 GP\n\nCandle — 1 CP\n\nCase, Crossbow Bolt 1 lb. 1 GP\n\nCase, Map or Scroll 1 lb. 1 GP\n\nChain 10 lb. 5 GP\n\nChest 25 lb. 5 GP\n\nClimber's Kit 12 lb. 25 GP\n\nClothes, Fine 6 lb. 15 GP\n\nClothes, Traveler's 4 lb. 2 GP\n\nComponent Pouch 2 lb. 25 GP\n\nCostume 4 lb. 5 GP\n\nCrowbar 5 lb. 2 GP\n\nDiplomat's Pack 39 lb. 39 GP\n\nDruidic Focus Varies Varies\n\nDungeoneer's Pack 55 lb. 12 GP\n\nEntertainer's Pack 58½ lb. 40 GP\n\nExplorer's Pack 55 lb. 10 GP\n\nFlask 1 lb. 2 CP\n\nGrappling Hook 4 lb. 2 GP\n\nHealer's Kit 3 lb. 5 GP\n\nHoly Symbol Varies Varies\n\nHoly Water 1 lb. 25 GP\n\nHunting Trap 25 lb. 5 GP\n\nInk — 10 GP\n\nInk Pen — 2 CP\n\nJug 4 lb. 2 CP\n\nLadder 25 lb. 1 SP\n\nLamp 1 lb. 5 SP\n\nLantern, Bullseye 2 lb. 10 GP\n\nLantern, Hooded 2 lb. 5 GP\n\nLock 1 lb. 10 GP\n\nMagnifying Glass — 100 GP\n\nManacles 6 lb. 2 GP\n\nMap — 1 GP\n\nMirror 1/2 lb. 5 GP\n\nNet 3 lb. 1 GP\n\nOil 1 lb. 1 SP\n\nPaper — 2 SP\n\nParchment — 1 SP\n\nPerfume — 5 GP\n\nPoison, Basic — 100 GP\n\nPole 7 lb. 5 CP\n\nPot, Iron 10 lb. 2 GP\n\nPotion of Healing 1/2 lb. 50 GP\n\nPouch 1 lb. 5 SP\n\nPriest's Pack 29 lb. 33 GP\n\nQuiver 1 lb. 1 GP\n\nRam, Portable 35 lb. 4 GP\n\nRations 2 lb. 5 SP\n\nRobe 4 lb. 1 GP\n\nRope 5 lb. 1 GP\n\nSack 1/2 lb. 1 CP\n\nScholar's Pack 22 lb. 40 GP\n\nShovel 5 lb. 2 GP\n\nSignal Whistle — 5 CP\n\nSpell Scroll (Cantrip) — 30 GP\n\nSpell Scroll (Level 1) — 50 GP\n\nSpikes, Iron 5 lb. 1 GP\n\nSpyglass 1 lb. 1,000 GP\n\nString — 1 SP\n\nTent 20 lb. 2 GP\n\nTinderbox 1 lb. 5 SP\n\nTorch 1 lb. 1 CP\n\nVial — 1 GP\n\nWaterskin 5 lb. (full) 2 SP\n\nAmmunition\n\nType Amount Storage Weight Cost\n\nArrows 20 Quiver 1 lb. 1 GP\n\nBolts 20 Case 1½ lb. 1 GP\n\nBullets, Firearm 10 Pouch 2 lb. 3 GP\n\nBullets, Sling 20 Pouch 1½ lb. 4 CP\n\nNeedles 50 Pouch 1 lb. 1 GP Weight: 2 lb.",
     "cost": 3,
     "currency": "gp"
   },
@@ -345,7 +323,7 @@
     "tags": [
       "ammunition"
     ],
-    "notes": "Bundle of 20. Typically stored in a Pouch (sold separately). After a fight, spend 1 minute to recover half the ammunition used. Weight: 1½ lb.",
+    "notes": "Ammunition is required by a weapon that has the Ammunition property. A weapon's description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.\n\nAdventuring Gear\n\nItem Weight Cost\n\nAcid 1 lb. 25 GP\n\nAlchemist's Fire 1 lb. 50 GP\n\nAmmunition Varies Varies\n\nAntitoxin — 50 GP\n\nArcane Focus Varies Varies\n\nBackpack 5 lb. 2 GP\n\nBall Bearings 2 lb. 1 GP\n\nBarrel 70 lb. 2 GP\n\nBasket 2 lb. 4 SP\n\nBedroll 7 lb. 1 GP\n\nBell — 1 GP\n\nBlanket 3 lb. 5 SP\n\nBlock and Tackle 5 lb. 1 GP\n\nBook 5 lb. 25 GP\n\nBottle, Glass 2 lb. 2 GP\n\nBucket 2 lb. 5 CP\n\nBurglar's Pack 42 lb. 16 GP\n\nCaltrops 2 lb. 1 GP\n\nCandle — 1 CP\n\nCase, Crossbow Bolt 1 lb. 1 GP\n\nCase, Map or Scroll 1 lb. 1 GP\n\nChain 10 lb. 5 GP\n\nChest 25 lb. 5 GP\n\nClimber's Kit 12 lb. 25 GP\n\nClothes, Fine 6 lb. 15 GP\n\nClothes, Traveler's 4 lb. 2 GP\n\nComponent Pouch 2 lb. 25 GP\n\nCostume 4 lb. 5 GP\n\nCrowbar 5 lb. 2 GP\n\nDiplomat's Pack 39 lb. 39 GP\n\nDruidic Focus Varies Varies\n\nDungeoneer's Pack 55 lb. 12 GP\n\nEntertainer's Pack 58½ lb. 40 GP\n\nExplorer's Pack 55 lb. 10 GP\n\nFlask 1 lb. 2 CP\n\nGrappling Hook 4 lb. 2 GP\n\nHealer's Kit 3 lb. 5 GP\n\nHoly Symbol Varies Varies\n\nHoly Water 1 lb. 25 GP\n\nHunting Trap 25 lb. 5 GP\n\nInk — 10 GP\n\nInk Pen — 2 CP\n\nJug 4 lb. 2 CP\n\nLadder 25 lb. 1 SP\n\nLamp 1 lb. 5 SP\n\nLantern, Bullseye 2 lb. 10 GP\n\nLantern, Hooded 2 lb. 5 GP\n\nLock 1 lb. 10 GP\n\nMagnifying Glass — 100 GP\n\nManacles 6 lb. 2 GP\n\nMap — 1 GP\n\nMirror 1/2 lb. 5 GP\n\nNet 3 lb. 1 GP\n\nOil 1 lb. 1 SP\n\nPaper — 2 SP\n\nParchment — 1 SP\n\nPerfume — 5 GP\n\nPoison, Basic — 100 GP\n\nPole 7 lb. 5 CP\n\nPot, Iron 10 lb. 2 GP\n\nPotion of Healing 1/2 lb. 50 GP\n\nPouch 1 lb. 5 SP\n\nPriest's Pack 29 lb. 33 GP\n\nQuiver 1 lb. 1 GP\n\nRam, Portable 35 lb. 4 GP\n\nRations 2 lb. 5 SP\n\nRobe 4 lb. 1 GP\n\nRope 5 lb. 1 GP\n\nSack 1/2 lb. 1 CP\n\nScholar's Pack 22 lb. 40 GP\n\nShovel 5 lb. 2 GP\n\nSignal Whistle — 5 CP\n\nSpell Scroll (Cantrip) — 30 GP\n\nSpell Scroll (Level 1) — 50 GP\n\nSpikes, Iron 5 lb. 1 GP\n\nSpyglass 1 lb. 1,000 GP\n\nString — 1 SP\n\nTent 20 lb. 2 GP\n\nTinderbox 1 lb. 5 SP\n\nTorch 1 lb. 1 CP\n\nVial — 1 GP\n\nWaterskin 5 lb. (full) 2 SP\n\nAmmunition\n\nType Amount Storage Weight Cost\n\nArrows 20 Quiver 1 lb. 1 GP\n\nBolts 20 Case 1½ lb. 1 GP\n\nBullets, Firearm 10 Pouch 2 lb. 3 GP\n\nBullets, Sling 20 Pouch 1½ lb. 4 CP\n\nNeedles 50 Pouch 1 lb. 1 GP Weight: 1½ lb.",
     "cost": 4,
     "currency": "cp"
   },
@@ -356,7 +334,7 @@
     "tags": [
       "pack"
     ],
-    "notes": "Pack contents: Backpack, Ball Bearings, Bell, 10 Candles, Crowbar, Hooded Lantern, 7 flasks of Oil, 5 days of Rations, Rope, Tinderbox, Waterskin. Weight: 42 lb.",
+    "notes": "A Burglar's Pack contains the following items: Backpack, Ball Bearings, Bell, 10 Candles, Crowbar, Hooded Lantern, 7 flasks of Oil, 5 days of Rations, Rope, Tinderbox, and Waterskin. Weight: 42 lb.",
     "cost": 16,
     "currency": "gp"
   },
@@ -368,7 +346,7 @@
       "artisan",
       "ability:dexterity"
     ],
-    "notes": "Ability: Dexterity. Utilize: Write ornate, forgery-resistant text (DC 15). Craft: Ink, Spell Scroll. Weight: 5 lb.",
+    "notes": "Ability: Dexterity\nWeight: 5 lb.\nUtilize: Write text with impressive flourishes that guard against forgery (DC 15)\nCraft: Ink, _Spell Scroll_",
     "cost": 10,
     "currency": "gp"
   },
@@ -377,7 +355,7 @@
     "name": "Caltrops",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Utilize action: spread them over a 5-ft square within 5 ft. A creature entering the area for the first time on a turn makes a DC 15 Dex save or takes 1 Piercing damage and has Speed 0 until the start of its next turn. 10 minutes to recover. Weight: 2 lb.",
+    "notes": "As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrops. Weight: 2 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -400,7 +378,7 @@
     "tags": [
       "light"
     ],
-    "notes": "Burns for 1 hour: Bright Light in a 5-ft radius and Dim Light 5 ft beyond. Weight: —.",
+    "notes": "For 1 hour, a lit Candle sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet. Weight: —.",
     "cost": 1,
     "currency": "cp"
   },
@@ -412,7 +390,7 @@
       "artisan",
       "ability:strength"
     ],
-    "notes": "Ability: Strength. Utilize: Seal or pry open a door or container (DC 20). Craft: Club, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable Ram, Torch. Weight: 6 lb.",
+    "notes": "Ability: Strength\nWeight: 6 lb.\nUtilize: Seal or pry open a door or container (DC 20)\nCraft: Club, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable Ram, Torch",
     "cost": 8,
     "currency": "gp"
   },
@@ -448,7 +426,7 @@
       "artisan",
       "ability:wisdom"
     ],
-    "notes": "Ability: Wisdom. Utilize: Draft a map of a small area (DC 15). Craft: Map. Weight: 6 lb.",
+    "notes": "Ability: Wisdom\nWeight: 6 lb.\nUtilize: Draft a map of a small area (DC 15)\nCraft: Map",
     "cost": 15,
     "currency": "gp"
   },
@@ -460,7 +438,7 @@
       "container",
       "ammunition-storage"
     ],
-    "notes": "Holds up to 20 Bolts. Weight: 1 lb.",
+    "notes": "A Crossbow Bolt Case holds up to 20 Bolts. Weight: 1 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -471,7 +449,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 10 sheets of paper or 5 sheets of parchment. Weight: 1 lb.",
+    "notes": "A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment. Weight: 1 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -480,7 +458,7 @@
     "name": "Chain",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Utilize action: bind a Grappled, Incapacitated, or Restrained creature within 5 ft with a DC 13 Str (Athletics) check; bound legs mean Restrained. Escape: DC 18 Dex (Acrobatics) as an action. Burst: DC 20 Str (Athletics) as an action. Weight: 10 lb.",
+    "notes": "As a Utilize action, you can wrap a Chain around an unwilling creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Strength (Athletics) check. If the creature's legs are bound, the creature has the Restrained condition until it escapes. Escaping the Chain requires the creature to make a successful DC 18 Dexterity (Acrobatics) check as an action. Bursting the Chain requires a successful DC 20 Strength (Athletics) check as an action. Weight: 10 lb.",
     "cost": 5,
     "currency": "gp"
   },
@@ -545,7 +523,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 12 cubic ft. Weight: 25 lb.",
+    "notes": "A Chest holds up to 12 cubic feet of contents. Weight: 25 lb.",
     "cost": 5,
     "currency": "gp"
   },
@@ -554,7 +532,7 @@
     "name": "Climber's Kit",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Boot tips, gloves, pitons, and a harness. Utilize action to anchor yourself: you can't fall or move more than 25 ft from the anchor point until you undo it as a Bonus Action. Weight: 12 lb.",
+    "notes": "A Climber's Kit includes boot tips, gloves, pitons, and a harness. As a Utilize action, you can use the Climber's Kit to anchor yourself; when you do, you can't fall more than 25 feet from the anchor point, and you can't move more than 25 feet from there without undoing the anchor as a Bonus Action. Weight: 12 lb.",
     "cost": 25,
     "currency": "gp"
   },
@@ -565,7 +543,7 @@
     "tags": [
       "clothing"
     ],
-    "notes": "Expensive, finely detailed garments; some events and places admit only people wearing them. Weight: 6 lb.",
+    "notes": "Fine Clothes are made of expensive fabrics and adorned with expertly crafted details. Some events and locations admit only people wearing these clothes. Weight: 6 lb.",
     "cost": 15,
     "currency": "gp"
   },
@@ -576,7 +554,7 @@
     "tags": [
       "clothing"
     ],
-    "notes": "Durable garments made for travel in varied environments. Weight: 4 lb.",
+    "notes": "Traveler's Clothes are resilient garments designed for travel in various environments. Weight: 4 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -607,7 +585,7 @@
       "artisan",
       "ability:dexterity"
     ],
-    "notes": "Ability: Dexterity. Utilize: Modify footwear to give Advantage on the wearer's next Dex (Acrobatics) check (DC 10). Craft: Climber's Kit. Weight: 5 lb.",
+    "notes": "Ability: Dexterity\nWeight: 5 lb.\nUtilize: Modify footwear to give Advantage on the wearer's next Dexterity (Acrobatics) check (DC 10)\nCraft: Climber's Kit",
     "cost": 5,
     "currency": "gp"
   },
@@ -618,7 +596,7 @@
     "tags": [
       "spellcasting"
     ],
-    "notes": "Watertight pouch with compartments holding all the free Material components of your spells. Weight: 2 lb.",
+    "notes": "A Component Pouch is watertight and filled with compartments that hold all the free Material components of your spells. Weight: 2 lb.",
     "cost": 25,
     "currency": "gp"
   },
@@ -630,7 +608,7 @@
       "artisan",
       "ability:wisdom"
     ],
-    "notes": "Ability: Wisdom. Utilize: Improve a food's flavor (DC 10) or detect spoiled or poisoned food (DC 15). Craft: Rations. Weight: 8 lb.",
+    "notes": "Ability: Wisdom\nWeight: 8 lb.\nUtilize: Improve food's flavor (DC 10), or detect spoiled or poisoned food (DC 15)\nCraft: Rations",
     "cost": 1,
     "currency": "gp"
   },
@@ -652,7 +630,7 @@
     "tags": [
       "clothing"
     ],
-    "notes": "Advantage on ability checks to impersonate the person or type of person it represents. Weight: 4 lb.",
+    "notes": "While wearing a Costume, you have Advantage on any ability check you make to impersonate the person or type of person it represents. Weight: 4 lb.",
     "cost": 5,
     "currency": "gp"
   },
@@ -661,7 +639,7 @@
     "name": "Crowbar",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Advantage on Strength checks where its leverage can be applied. Weight: 5 lb.",
+    "notes": "Using a Crowbar gives you Advantage on Strength checks where the Crowbar's leverage can be applied. Weight: 5 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -672,7 +650,7 @@
     "tags": [
       "arcane-focus"
     ],
-    "notes": "Arcane Focus: Spellcasting Focus for Sorcerers, Warlocks, and Wizards. Weight: 1 lb.",
+    "notes": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.\n\nArcane Focuses\n\nFocus Weight Cost\n\nCrystal 1 lb. 10 GP\n\nOrb 3 lb. 20 GP\n\nRod 2 lb. 10 GP\n\nStaff (also a Quarterstaff) 4 lb. 5 GP\n\nWand 1 lb. 10 GP Weight: 1 lb.",
     "cost": 10,
     "currency": "gp"
   },
@@ -725,7 +703,7 @@
       "gaming-set",
       "ability:wisdom"
     ],
-    "notes": "Gaming set (each variant is a separate proficiency). Ability: Wisdom. Utilize: Discern whether someone is cheating (DC 10) or win the game (DC 20). Weight: —.",
+    "notes": "Ability: Wisdom\nWeight: —\nUtilize: Discern whether someone is cheating (DC 10), or win the game (DC 20)\nVariants: Dice (1 SP), dragonchess (1 GP), playing cards (5 SP), three-dragon ante (1 GP)",
     "cost": 1,
     "currency": "sp"
   },
@@ -736,7 +714,7 @@
     "tags": [
       "pack"
     ],
-    "notes": "Pack contents: Chest, Fine Clothes, Ink, 5 Ink Pens, Lamp, 2 Map or Scroll Cases, 4 flasks of Oil, 5 sheets of Paper, 5 sheets of Parchment, Perfume, Tinderbox. Weight: 39 lb.",
+    "notes": "A Diplomat's Pack contains the following items: Chest, Fine Clothes, Ink, 5 Ink Pens, Lamp, 2 Map or Scroll Cases, 4 flasks of Oil, 5 sheets of Paper, 5 sheets of Parchment, Perfume, and Tinderbox. Weight: 39 lb.",
     "cost": 39,
     "currency": "gp"
   },
@@ -747,7 +725,7 @@
     "tags": [
       "ability:charisma"
     ],
-    "notes": "Ability: Charisma. Utilize: Apply makeup (DC 10). Craft: Costume. Weight: 3 lb.",
+    "notes": "Ability: Charisma\nWeight: 3 lb.\nUtilize: Apply makeup (DC 10)\nCraft: Costume",
     "cost": 25,
     "currency": "gp"
   },
@@ -759,7 +737,7 @@
       "gaming-set",
       "ability:wisdom"
     ],
-    "notes": "Gaming set (each variant is a separate proficiency). Ability: Wisdom. Utilize: Discern whether someone is cheating (DC 10) or win the game (DC 20). Weight: —.",
+    "notes": "Ability: Wisdom\nWeight: —\nUtilize: Discern whether someone is cheating (DC 10), or win the game (DC 20)\nVariants: Dice (1 SP), dragonchess (1 GP), playing cards (5 SP), three-dragon ante (1 GP)",
     "cost": 1,
     "currency": "gp"
   },
@@ -771,7 +749,7 @@
       "musical-instrument",
       "ability:charisma"
     ],
-    "notes": "Musical instrument (each variant is a separate proficiency). Ability: Charisma. Utilize: Play a known tune (DC 10) or improvise a song (DC 15). Weight: 3 lb.",
+    "notes": "Ability: Charisma\nWeight: Varies\nUtilize: Play a known tune (DC 10), or improvise a song (DC 15)\nVariants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)\nItem Weight: 3 lb.",
     "cost": 6,
     "currency": "gp"
   },
@@ -783,7 +761,7 @@
       "musical-instrument",
       "ability:charisma"
     ],
-    "notes": "Musical instrument (each variant is a separate proficiency). Ability: Charisma. Utilize: Play a known tune (DC 10) or improvise a song (DC 15). Weight: 10 lb.",
+    "notes": "Ability: Charisma\nWeight: Varies\nUtilize: Play a known tune (DC 10), or improvise a song (DC 15)\nVariants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)\nItem Weight: 10 lb.",
     "cost": 25,
     "currency": "gp"
   },
@@ -794,7 +772,7 @@
     "tags": [
       "pack"
     ],
-    "notes": "Pack contents: Backpack, Caltrops, Crowbar, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, Waterskin. Weight: 55 lb.",
+    "notes": "A Dungeoneer's Pack contains the following items: Backpack, Caltrops, Crowbar, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin. Weight: 55 lb.",
     "cost": 12,
     "currency": "gp"
   },
@@ -828,7 +806,7 @@
     "tags": [
       "holy-symbol"
     ],
-    "notes": "Holy Symbol: Spellcasting Focus for Clerics and Paladins. Must be borne on fabric (e.g., a tabard or banner) or a Shield. Weight: —.",
+    "notes": "A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic. A Cleric or Paladin can use a Holy Symbol as a Spellcasting Focus.\n\nThe table indicates whether a Holy Symbol needs to be held, worn, or borne on fabric (such as a tabard or banner) or a Shield.\n\nHoly Symbols\n\nSymbol Weight Cost\n\nAmulet (worn or held) 1 lb. 5 GP\n\nEmblem (borne on fabric or a Shield) — 5 GP\n\nReliquary (held) 2 lb. 5 GP Weight: —.",
     "cost": 5,
     "currency": "gp"
   },
@@ -839,7 +817,7 @@
     "tags": [
       "pack"
     ],
-    "notes": "Pack contents: Backpack, Bedroll, Bell, Bullseye Lantern, 3 Costumes, Mirror, 8 flasks of Oil, 9 days of Rations, Tinderbox, Waterskin. Weight: 58½ lb.",
+    "notes": "An Entertainer's Pack contains the following items: Backpack, Bedroll, Bell, Bullseye Lantern, 3 Costumes, Mirror, 8 flasks of Oil, 9 days of Rations, Tinderbox, and Waterskin. Weight: 58½ lb.",
     "cost": 40,
     "currency": "gp"
   },
@@ -850,7 +828,7 @@
     "tags": [
       "pack"
     ],
-    "notes": "Pack contents: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, Waterskin. Weight: 55 lb.",
+    "notes": "An Explorer's Pack contains the following items: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin. Weight: 55 lb.",
     "cost": 10,
     "currency": "gp"
   },
@@ -890,7 +868,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 1 pint. Weight: 1 lb.",
+    "notes": "A Flask holds up to 1 pint. Weight: 1 lb.",
     "cost": 2,
     "currency": "cp"
   },
@@ -902,7 +880,7 @@
       "musical-instrument",
       "ability:charisma"
     ],
-    "notes": "Musical instrument (each variant is a separate proficiency). Ability: Charisma. Utilize: Play a known tune (DC 10) or improvise a song (DC 15). Weight: 1 lb.",
+    "notes": "Ability: Charisma\nWeight: Varies\nUtilize: Play a known tune (DC 10), or improvise a song (DC 15)\nVariants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)\nItem Weight: 1 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -913,7 +891,7 @@
     "tags": [
       "ability:dexterity"
     ],
-    "notes": "Ability: Dexterity. Utilize: Mimic up to 10 words of someone else's handwriting (DC 15) or duplicate a wax seal (DC 20). Weight: 5 lb.",
+    "notes": "Ability: Dexterity\nWeight: 5 lb.\nUtilize: Mimic 10 or fewer words of someone else's handwriting (DC 15), or duplicate a wax seal (DC 20)",
     "cost": 15,
     "currency": "gp"
   },
@@ -959,7 +937,7 @@
       "artisan",
       "ability:intelligence"
     ],
-    "notes": "Ability: Intelligence. Utilize: Discern what a glass object held in the past 24 hours (DC 15). Craft: Glass Bottle, Magnifying Glass, Spyglass, Vial. Weight: 5 lb.",
+    "notes": "Ability: Intelligence\nWeight: 5 lb.\nUtilize: Discern what a glass object held in the past 24 hours (DC 15)\nCraft: Glass Bottle, Magnifying Glass, Spyglass, Vial",
     "cost": 30,
     "currency": "gp"
   },
@@ -979,7 +957,7 @@
     "name": "Grappling Hook",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Utilize action: throw it at a railing, ledge, or other catch within 50 ft; it catches on a successful DC 13 Dex (Acrobatics) check. With a Rope tied to it, you can then climb. Weight: 4 lb.",
+    "notes": "As a Utilize action, you can throw the Grappling Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity (Acrobatics) check. If you tied a Rope to the hook, you can then climb it. Weight: 4 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -1126,7 +1104,7 @@
     "tags": [
       "healing"
     ],
-    "notes": "10 uses. Utilize action: expend a use to stabilize an Unconscious creature at 0 HP without a Wis (Medicine) check. Weight: 3 lb.",
+    "notes": "A Healer's Kit has ten uses. As a Utilize action, you can expend one of its uses to stabilize an Unconscious creature that has 0 Hit Points without needing to make a Wisdom (Medicine) check. Weight: 3 lb.",
     "cost": 5,
     "currency": "gp"
   },
@@ -1159,7 +1137,7 @@
     "tags": [
       "ability:intelligence"
     ],
-    "notes": "Ability: Intelligence. Utilize: Identify a plant (DC 10). Craft: Antitoxin, Candle, Healer's Kit, Potion of Healing. Weight: 3 lb.",
+    "notes": "Ability: Intelligence\nWeight: 3 lb.\nUtilize: Identify a plant (DC 10)\nCraft: Antitoxin, Candle, Healer's Kit, _Potion of Healing_",
     "cost": 5,
     "currency": "gp"
   },
@@ -1185,7 +1163,7 @@
     "tags": [
       "thrown"
     ],
-    "notes": "Replace one attack of the Attack action to throw it at a creature you can see within 20 ft; Dex save (DC 8 + your Dex mod + PB) or take 2d8 Radiant damage if it is a Fiend or Undead. Weight: 1 lb.",
+    "notes": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Holy Water. Target one creature you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d8 Radiant damage if it is a Fiend or an Undead. Weight: 1 lb.",
     "cost": 25,
     "currency": "gp"
   },
@@ -1197,7 +1175,7 @@
       "musical-instrument",
       "ability:charisma"
     ],
-    "notes": "Musical instrument (each variant is a separate proficiency). Ability: Charisma. Utilize: Play a known tune (DC 10) or improvise a song (DC 15). Weight: 2 lb.",
+    "notes": "Ability: Charisma\nWeight: Varies\nUtilize: Play a known tune (DC 10), or improvise a song (DC 15)\nVariants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)\nItem Weight: 2 lb.",
     "cost": 3,
     "currency": "gp"
   },
@@ -1230,7 +1208,7 @@
     "name": "Hunting Trap",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Utilize action to set. A creature stepping on the plate makes a DC 13 Dex save or takes 1d4 Piercing damage and has Speed 0 until the start of its next turn; afterward it can move only as far as the chain allows (typically 3 ft). Freeing a creature takes an action and a DC 13 Str (Athletics) check; each failure deals 1 Piercing damage to the trapped creature. Weight: 25 lb.",
+    "notes": "As a Utilize action, you can set a Hunting Trap, which is a sawtooth steel ring that snaps shut when a creature steps on a pressure plate in the center.\n\nThe trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground. A creature that steps on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 Piercing damage and have its Speed reduced to 0 until the start of its next turn. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet). A creature can use its action to make a DC 13 Strength (Athletics) check, freeing itself or another creature within its reach on a success. Each failed check deals 1 Piercing damage to the trapped creature. Weight: 25 lb.",
     "cost": 5,
     "currency": "gp"
   },
@@ -1241,7 +1219,7 @@
     "tags": [
       "writing"
     ],
-    "notes": "1-ounce bottle; enough to write about 500 pages. Weight: —.",
+    "notes": "Ink comes in a 1-ounce bottle, which provides enough ink to write about 500 pages. Weight: —.",
     "cost": 10,
     "currency": "gp"
   },
@@ -1252,7 +1230,7 @@
     "tags": [
       "writing"
     ],
-    "notes": "Used with Ink to write or draw. Weight: —.",
+    "notes": "Using Ink, an Ink Pen is used to write or draw. Weight: —.",
     "cost": 2,
     "currency": "cp"
   },
@@ -1283,7 +1261,7 @@
       "artisan",
       "ability:intelligence"
     ],
-    "notes": "Ability: Intelligence. Utilize: Discern a gem's value (DC 15). Craft: Arcane Focus, Holy Symbol. Weight: 2 lb.",
+    "notes": "Ability: Intelligence\nWeight: 2 lb.\nUtilize: Discern a gem's value (DC 15)\nCraft: Arcane Focus, Holy Symbol",
     "cost": 25,
     "currency": "gp"
   },
@@ -1294,7 +1272,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 1 gallon. Weight: 4 lb.",
+    "notes": "A Jug holds up to 1 gallon. Weight: 4 lb.",
     "cost": 2,
     "currency": "cp"
   },
@@ -1307,7 +1285,7 @@
       "waterborne",
       "ship"
     ],
-    "notes": "Large vehicle. Speed 1 mph; crew 1; passengers 6; cargo 1/2 tons; AC 15; HP 100; damage threshold 10. Used on lakes and rivers.",
+    "notes": "Large vehicle. Speed 1 mph; crew 1; passengers 6; cargo 1/2 tons; AC 15; HP 100; damage threshold 10.\n\nA ship sailing against a strong wind moves at half speed. In a dead calm (no wind), waterborne ships can't move under sail and must be rowed. Keelboats and Rowboats are used on lakes and rivers. If going downstream, add the speed of the current (typically 3 miles per hour) to the speed of the vehicle. These vehicles can't be rowed against any significant current, but they can be pulled upstream by draft animals on the shores. A Rowboat can be carried and weighs 100 pounds.\n\nShip Speed Crew Passengers Cargo (Tons) AC HP Damage Threshold Cost\n\nAirship 8 mph 10 20 1 13 300 — 40,000 GP\n\nGalley 4 mph 80 — 150 15 500 20 30,000 GP\n\nKeelboat 1 mph 1 6 1/2 15 100 10 3,000 GP\n\nLongship 3 mph 40 150 10 15 300 15 10,000 GP\n\nRowboat 1½ mph 1 3 — 11 50 — 50 GP\n\nSailing Ship 2 mph 20 20 100 15 300 15 10,000 GP\n\nWarship 2½ mph 60 60 200 15 500 20 25,000 GP",
     "cost": 3000,
     "currency": "gp"
   },
@@ -1316,7 +1294,7 @@
     "name": "Ladder",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "10 ft tall; you must climb to move up or down it. Weight: 25 lb.",
+    "notes": "A Ladder is 10 feet tall. You must climb to move up or down it. Weight: 25 lb.",
     "cost": 1,
     "currency": "sp"
   },
@@ -1327,7 +1305,7 @@
     "tags": [
       "light"
     ],
-    "notes": "Burns Oil: Bright Light in a 15-ft radius and Dim Light 30 ft beyond. Weight: 1 lb.",
+    "notes": "A Lamp burns Oil as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet. Weight: 1 lb.",
     "cost": 5,
     "currency": "sp"
   },
@@ -1359,7 +1337,7 @@
     "tags": [
       "light"
     ],
-    "notes": "Burns Oil: Bright Light in a 60-ft Cone and Dim Light 60 ft beyond. Weight: 2 lb.",
+    "notes": "A Bullseye Lantern burns Oil as fuel to cast Bright Light in a 60-foot Cone and Dim Light for an additional 60 feet. Weight: 2 lb.",
     "cost": 10,
     "currency": "gp"
   },
@@ -1370,7 +1348,7 @@
     "tags": [
       "light"
     ],
-    "notes": "Burns Oil: Bright Light in a 30-ft radius and Dim Light 30 ft beyond. Bonus Action: lower the hood (Dim Light in a 5-ft radius) or raise it. Weight: 2 lb.",
+    "notes": "A Hooded Lantern burns Oil as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. As a Bonus Action, you can lower the hood, reducing the light to Dim Light in a 5-foot radius, or raise it again. Weight: 2 lb.",
     "cost": 5,
     "currency": "gp"
   },
@@ -1397,7 +1375,7 @@
       "artisan",
       "ability:dexterity"
     ],
-    "notes": "Ability: Dexterity. Utilize: Add a design to a leather item (DC 10). Craft: Sling, Whip, Hide Armor, Leather Armor, Studded Leather Armor, Backpack, Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin. Weight: 5 lb.",
+    "notes": "Ability: Dexterity\nWeight: 5 lb.\nUtilize: Add a design to a leather item (DC 10)\nCraft: Sling, Whip, Hide Armor, Leather Armor, Studded Leather Armor, Backpack, Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin",
     "cost": 5,
     "currency": "gp"
   },
@@ -1447,7 +1425,7 @@
     "name": "Lock",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Comes with a key. Without it, picking the Lock takes Thieves' Tools and a DC 15 Dex (Sleight of Hand) check. Weight: 1 lb.",
+    "notes": "A Lock comes with a key. Without the key, a creature can use Thieves' Tools to pick this Lock with a successful DC 15 Dexterity (Sleight of Hand) check. Weight: 1 lb.",
     "cost": 10,
     "currency": "gp"
   },
@@ -1512,7 +1490,7 @@
       "musical-instrument",
       "ability:charisma"
     ],
-    "notes": "Musical instrument (each variant is a separate proficiency). Ability: Charisma. Utilize: Play a known tune (DC 10) or improvise a song (DC 15). Weight: 2 lb.",
+    "notes": "Ability: Charisma\nWeight: Varies\nUtilize: Play a known tune (DC 10), or improvise a song (DC 15)\nVariants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)\nItem Weight: 2 lb.",
     "cost": 35,
     "currency": "gp"
   },
@@ -1524,7 +1502,7 @@
       "musical-instrument",
       "ability:charisma"
     ],
-    "notes": "Musical instrument (each variant is a separate proficiency). Ability: Charisma. Utilize: Play a known tune (DC 10) or improvise a song (DC 15). Weight: 2 lb.",
+    "notes": "Ability: Charisma\nWeight: Varies\nUtilize: Play a known tune (DC 10), or improvise a song (DC 15)\nVariants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)\nItem Weight: 2 lb.",
     "cost": 30,
     "currency": "gp"
   },
@@ -1550,7 +1528,7 @@
     "name": "Magnifying Glass",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Advantage on checks to appraise or inspect a highly detailed item. Can light a fire given sunlight-bright light, tinder, and about 5 minutes. Weight: —.",
+    "notes": "A Magnifying Glass grants Advantage on any ability check made to appraise or inspect a highly detailed item. Lighting a fire with a Magnifying Glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite. Weight: —.",
     "cost": 100,
     "currency": "gp"
   },
@@ -1559,7 +1537,7 @@
     "name": "Manacles",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Utilize action: bind a Small or Medium Grappled, Incapacitated, or Restrained creature within 5 ft with a DC 13 Dex (Sleight of Hand) check. Bound: Disadvantage on attack rolls; Restrained if chained to a fixed point. Escape: DC 20 Dex (Sleight of Hand) as an action. Burst: DC 25 Str (Athletics) as an action. Comes with a key; picking takes Thieves' Tools and DC 15 Dex (Sleight of Hand). Weight: 6 lb.",
+    "notes": "As a Utilize action, you can use Manacles to bind an unwilling Small or Medium creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Dexterity (Sleight of Hand) check. While bound, a creature has Disadvantage on attack rolls, and the creature is Restrained if the Manacles are attached to a chain or hook that is fixed in place. Escaping the Manacles requires a successful DC 20 Dexterity (Sleight of Hand) check as an action. Bursting them requires a successful DC 25 Strength (Athletics) check as an action.\n\nEach set of Manacles comes with a key. Without the key, a creature can use Thieves' Tools to pick the Manacles' lock with a successful DC 15 Dexterity (Sleight of Hand) check. Weight: 6 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -1568,7 +1546,7 @@
     "name": "Map",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Consulting an accurate Map gives +5 to Wis (Survival) checks to find your way in the place it shows. Weight: —.",
+    "notes": "If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it. Weight: —.",
     "cost": 1,
     "currency": "gp"
   },
@@ -1580,7 +1558,7 @@
       "artisan",
       "ability:strength"
     ],
-    "notes": "Ability: Strength. Utilize: Chisel a symbol or hole in stone (DC 10). Craft: Block and Tackle. Weight: 8 lb.",
+    "notes": "Ability: Strength\nWeight: 8 lb.\nUtilize: Chisel a symbol or hole in stone (DC 10)\nCraft: Block and Tackle",
     "cost": 10,
     "currency": "gp"
   },
@@ -1693,7 +1671,7 @@
     "name": "Mirror",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Handheld steel mirror; handy for grooming, peeking around corners, and signaling with reflected light. Weight: 1/2 lb.",
+    "notes": "A handheld steel Mirror is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal. Weight: 1/2 lb.",
     "cost": 5,
     "currency": "gp"
   },
@@ -1755,7 +1733,7 @@
     "tags": [
       "ability:wisdom"
     ],
-    "notes": "Ability: Wisdom. Utilize: Plot a course (DC 10) or determine position by stargazing (DC 15). Weight: 2 lb.",
+    "notes": "Ability: Wisdom\nWeight: 2 lb.\nUtilize: Plot a course (DC 10), or determine position by stargazing (DC 15)",
     "cost": 25,
     "currency": "gp"
   },
@@ -1766,7 +1744,7 @@
     "tags": [
       "ammunition"
     ],
-    "notes": "Bundle of 50. Typically stored in a Pouch (sold separately). After a fight, spend 1 minute to recover half the ammunition used. Weight: 1 lb.",
+    "notes": "Ammunition is required by a weapon that has the Ammunition property. A weapon's description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.\n\nAdventuring Gear\n\nItem Weight Cost\n\nAcid 1 lb. 25 GP\n\nAlchemist's Fire 1 lb. 50 GP\n\nAmmunition Varies Varies\n\nAntitoxin — 50 GP\n\nArcane Focus Varies Varies\n\nBackpack 5 lb. 2 GP\n\nBall Bearings 2 lb. 1 GP\n\nBarrel 70 lb. 2 GP\n\nBasket 2 lb. 4 SP\n\nBedroll 7 lb. 1 GP\n\nBell — 1 GP\n\nBlanket 3 lb. 5 SP\n\nBlock and Tackle 5 lb. 1 GP\n\nBook 5 lb. 25 GP\n\nBottle, Glass 2 lb. 2 GP\n\nBucket 2 lb. 5 CP\n\nBurglar's Pack 42 lb. 16 GP\n\nCaltrops 2 lb. 1 GP\n\nCandle — 1 CP\n\nCase, Crossbow Bolt 1 lb. 1 GP\n\nCase, Map or Scroll 1 lb. 1 GP\n\nChain 10 lb. 5 GP\n\nChest 25 lb. 5 GP\n\nClimber's Kit 12 lb. 25 GP\n\nClothes, Fine 6 lb. 15 GP\n\nClothes, Traveler's 4 lb. 2 GP\n\nComponent Pouch 2 lb. 25 GP\n\nCostume 4 lb. 5 GP\n\nCrowbar 5 lb. 2 GP\n\nDiplomat's Pack 39 lb. 39 GP\n\nDruidic Focus Varies Varies\n\nDungeoneer's Pack 55 lb. 12 GP\n\nEntertainer's Pack 58½ lb. 40 GP\n\nExplorer's Pack 55 lb. 10 GP\n\nFlask 1 lb. 2 CP\n\nGrappling Hook 4 lb. 2 GP\n\nHealer's Kit 3 lb. 5 GP\n\nHoly Symbol Varies Varies\n\nHoly Water 1 lb. 25 GP\n\nHunting Trap 25 lb. 5 GP\n\nInk — 10 GP\n\nInk Pen — 2 CP\n\nJug 4 lb. 2 CP\n\nLadder 25 lb. 1 SP\n\nLamp 1 lb. 5 SP\n\nLantern, Bullseye 2 lb. 10 GP\n\nLantern, Hooded 2 lb. 5 GP\n\nLock 1 lb. 10 GP\n\nMagnifying Glass — 100 GP\n\nManacles 6 lb. 2 GP\n\nMap — 1 GP\n\nMirror 1/2 lb. 5 GP\n\nNet 3 lb. 1 GP\n\nOil 1 lb. 1 SP\n\nPaper — 2 SP\n\nParchment — 1 SP\n\nPerfume — 5 GP\n\nPoison, Basic — 100 GP\n\nPole 7 lb. 5 CP\n\nPot, Iron 10 lb. 2 GP\n\nPotion of Healing 1/2 lb. 50 GP\n\nPouch 1 lb. 5 SP\n\nPriest's Pack 29 lb. 33 GP\n\nQuiver 1 lb. 1 GP\n\nRam, Portable 35 lb. 4 GP\n\nRations 2 lb. 5 SP\n\nRobe 4 lb. 1 GP\n\nRope 5 lb. 1 GP\n\nSack 1/2 lb. 1 CP\n\nScholar's Pack 22 lb. 40 GP\n\nShovel 5 lb. 2 GP\n\nSignal Whistle — 5 CP\n\nSpell Scroll (Cantrip) — 30 GP\n\nSpell Scroll (Level 1) — 50 GP\n\nSpikes, Iron 5 lb. 1 GP\n\nSpyglass 1 lb. 1,000 GP\n\nString — 1 SP\n\nTent 20 lb. 2 GP\n\nTinderbox 1 lb. 5 SP\n\nTorch 1 lb. 1 CP\n\nVial — 1 GP\n\nWaterskin 5 lb. (full) 2 SP\n\nAmmunition\n\nType Amount Storage Weight Cost\n\nArrows 20 Quiver 1 lb. 1 GP\n\nBolts 20 Case 1½ lb. 1 GP\n\nBullets, Firearm 10 Pouch 2 lb. 3 GP\n\nBullets, Sling 20 Pouch 1½ lb. 4 CP\n\nNeedles 50 Pouch 1 lb. 1 GP Weight: 1 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -1777,7 +1755,7 @@
     "tags": [
       "thrown"
     ],
-    "notes": "Replace one attack of the Attack action to throw it at a creature you can see within 15 ft; Dex save (DC 8 + your Dex mod + PB) or Restrained (Huge or larger targets succeed automatically). Escape: an action and a DC 10 Str (Athletics) check by the target or a creature within 5 ft. The Net has AC 10, 5 HP, and Immunity to Bludgeoning, Poison, and Psychic damage. Weight: 3 lb.",
+    "notes": "When you take the Attack action, you can replace one of your attacks with throwing a Net. Target a creature you can see within 15 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or have the Restrained condition until it escapes. The target succeeds automatically if it is Huge or larger.\n\nTo escape, the target or a creature within 5 feet of it must take an action to make a DC 10 Strength (Athletics) check, freeing the Restrained creature on a success. Destroying the Net (AC 10; 5 HP; Immunity to Bludgeoning, Poison, and Psychic damage) also frees the target, ending the effect. Weight: 3 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -1789,7 +1767,7 @@
       "thrown",
       "fuel"
     ],
-    "notes": "Throw (replaces one attack) at a target within 20 ft: Dex save (DC 8 + your Dex mod + PB) or be doused; a doused target takes an extra 5 Fire damage if it takes Fire damage within 1 minute. Or pour it (Utilize) on a 5-ft square within 5 ft: if lit, it burns for 2 rounds, dealing 5 Fire damage (once per turn) to creatures entering or ending their turn there. As fuel, a flask burns 6 total hours in a Lamp or Lantern. Weight: 1 lb.",
+    "notes": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.\n\n_Dousing a Creature or an Object._ When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or be covered in oil. If the target takes Fire damage before the oil dries (after 1 minute), the target takes an extra 5 Fire damage from burning oil.\n\n_Dousing a Space._ You can take the Utilize action to pour an Oil flask on level ground to cover a 5-foot-square area within 5 feet of yourself. If lit, the oil burns until the end of the turn 2 rounds from when the oil was lit (or 12 seconds) and deals 5 Fire damage to any creature that enters the area or ends its turn there. A creature can take this damage only once per turn.\n\n_Fuel._ Oil serves as fuel for Lamps and Lanterns. Once lit, a flask of Oil burns for 6 hours in a Lamp or Lantern. That duration doesn't need to be consecutive; you can extinguish the burning Oil (as a Utilize action) and rekindle it again until it has burned for a total of 6 hours. Weight: 1 lb.",
     "cost": 1,
     "currency": "sp"
   },
@@ -1800,7 +1778,7 @@
     "tags": [
       "arcane-focus"
     ],
-    "notes": "Arcane Focus: Spellcasting Focus for Sorcerers, Warlocks, and Wizards. Weight: 3 lb.",
+    "notes": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.\n\nArcane Focuses\n\nFocus Weight Cost\n\nCrystal 1 lb. 10 GP\n\nOrb 3 lb. 20 GP\n\nRod 2 lb. 10 GP\n\nStaff (also a Quarterstaff) 4 lb. 5 GP\n\nWand 1 lb. 10 GP Weight: 3 lb.",
     "cost": 20,
     "currency": "gp"
   },
@@ -1827,7 +1805,7 @@
       "artisan",
       "ability:wisdom"
     ],
-    "notes": "Ability: Wisdom. Utilize: Paint a recognizable image of something you've seen (DC 10). Craft: Druidic Focus, Holy Symbol. Weight: 5 lb.",
+    "notes": "Ability: Wisdom\nWeight: 5 lb.\nUtilize: Paint a recognizable image of something you've seen (DC 10)\nCraft: Druidic Focus, Holy Symbol",
     "cost": 10,
     "currency": "gp"
   },
@@ -1839,7 +1817,7 @@
       "musical-instrument",
       "ability:charisma"
     ],
-    "notes": "Musical instrument (each variant is a separate proficiency). Ability: Charisma. Utilize: Play a known tune (DC 10) or improvise a song (DC 15). Weight: 2 lb.",
+    "notes": "Ability: Charisma\nWeight: Varies\nUtilize: Play a known tune (DC 10), or improvise a song (DC 15)\nVariants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)\nItem Weight: 2 lb.",
     "cost": 12,
     "currency": "gp"
   },
@@ -1850,7 +1828,7 @@
     "tags": [
       "writing"
     ],
-    "notes": "One sheet holds about 250 handwritten words. Weight: —.",
+    "notes": "One sheet of Paper can hold about 250 handwritten words. Weight: —.",
     "cost": 2,
     "currency": "sp"
   },
@@ -1861,7 +1839,7 @@
     "tags": [
       "writing"
     ],
-    "notes": "One sheet holds about 250 handwritten words. Weight: —.",
+    "notes": "One sheet of Parchment can hold about 250 handwritten words. Weight: —.",
     "cost": 1,
     "currency": "sp"
   },
@@ -1870,7 +1848,7 @@
     "name": "Perfume",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "4-ounce vial. For 1 hour after applying it, Advantage on Cha (Persuasion) checks to influence an Indifferent Humanoid within 5 ft. Weight: —.",
+    "notes": "Perfume comes in a 4-ounce vial. For 1 hour after applying Perfume to yourself, you have Advantage on Charisma (Persuasion) checks made to influence an Indifferent Humanoid within 5 feet of yourself. Weight: —.",
     "cost": 5,
     "currency": "gp"
   },
@@ -1951,7 +1929,7 @@
       "gaming-set",
       "ability:wisdom"
     ],
-    "notes": "Gaming set (each variant is a separate proficiency). Ability: Wisdom. Utilize: Discern whether someone is cheating (DC 10) or win the game (DC 20). Weight: —.",
+    "notes": "Ability: Wisdom\nWeight: —\nUtilize: Discern whether someone is cheating (DC 10), or win the game (DC 20)\nVariants: Dice (1 SP), dragonchess (1 GP), playing cards (5 SP), three-dragon ante (1 GP)",
     "cost": 5,
     "currency": "sp"
   },
@@ -1962,7 +1940,7 @@
     "tags": [
       "poison"
     ],
-    "notes": "Bonus Action: coat one weapon or up to 3 pieces of ammunition. Piercing or Slashing damage from it adds 1d4 Poison damage. Lasts 1 minute or until the damage is dealt. Weight: —.",
+    "notes": "As a Bonus Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of ammunition. A creature that takes Piercing or Slashing damage from the poisoned weapon or ammunition takes an extra 1d4 Poison damage. Once applied, the poison retains potency for 1 minute or until its damage is dealt, whichever comes first. Weight: —.",
     "cost": 100,
     "currency": "gp"
   },
@@ -1973,7 +1951,7 @@
     "tags": [
       "ability:intelligence"
     ],
-    "notes": "Ability: Intelligence. Utilize: Detect a poisoned object (DC 10). Craft: Basic Poison. Weight: 2 lb.",
+    "notes": "Ability: Intelligence\nWeight: 2 lb.\nUtilize: Detect a poisoned object (DC 10)\nCraft: Basic Poison",
     "cost": 50,
     "currency": "gp"
   },
@@ -1982,7 +1960,7 @@
     "name": "Pole",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "10 ft long; touch things up to 10 ft away. Vaulting with it gives Advantage on Str (Athletics) checks for High or Long Jumps. Weight: 7 lb.",
+    "notes": "A Pole is 10 feet long. You can use it to touch something up to 10 feet away. If you must make a Strength (Athletics) check as part of a High or Long Jump, you can use the Pole to vault, giving yourself Advantage on the check. Weight: 7 lb.",
     "cost": 5,
     "currency": "cp"
   },
@@ -2005,7 +1983,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 1 gallon. Weight: 10 lb.",
+    "notes": "An Iron Pot holds up to 1 gallon. Weight: 10 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -2017,7 +1995,7 @@
       "magic-item",
       "healing"
     ],
-    "notes": "Magic item. Bonus Action: drink it or give it to a creature within 5 ft, who regains 2d4 + 2 HP. Weight: 1/2 lb.",
+    "notes": "This potion is a magic item. As a Bonus Action, you can drink it or administer it to another creature within 5 feet of yourself. The creature that drinks the magical red fluid in this vial regains 2d4 + 2 Hit Points. Weight: 1/2 lb.",
     "cost": 50,
     "currency": "gp"
   },
@@ -2029,7 +2007,7 @@
       "artisan",
       "ability:intelligence"
     ],
-    "notes": "Ability: Intelligence. Utilize: Discern what a ceramic object held in the past 24 hours (DC 15). Craft: Jug, Lamp. Weight: 3 lb.",
+    "notes": "Ability: Intelligence\nWeight: 3 lb.\nUtilize: Discern what a ceramic object held in the past 24 hours (DC 15)\nCraft: Jug, Lamp",
     "cost": 10,
     "currency": "gp"
   },
@@ -2040,7 +2018,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 6 lb within 1/5 cubic ft. Weight: 1 lb.",
+    "notes": "A Pouch holds up to 6 pounds within one-fifth of a cubic foot. Weight: 1 lb.",
     "cost": 5,
     "currency": "sp"
   },
@@ -2051,7 +2029,7 @@
     "tags": [
       "pack"
     ],
-    "notes": "Pack contents: Backpack, Blanket, Holy Water, Lamp, 7 days of Rations, Robe, Tinderbox. Weight: 29 lb.",
+    "notes": "A Priest's Pack contains the following items: Backpack, Blanket, Holy Water, Lamp, 7 days of Rations, Robe, and Tinderbox. Weight: 29 lb.",
     "cost": 33,
     "currency": "gp"
   },
@@ -2082,7 +2060,7 @@
       "container",
       "ammunition-storage"
     ],
-    "notes": "Holds up to 20 Arrows. Weight: 1 lb.",
+    "notes": "A Quiver holds up to 20 Arrows. Weight: 1 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -2091,7 +2069,7 @@
     "name": "Ram, Portable",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "+4 bonus to Strength checks to break down doors; one helper gives you Advantage on the check. Weight: 35 lb.",
+    "notes": "You can use a Portable Ram to break down doors. When doing so, you gain a +4 bonus to the Strength check. One other character can help you use the ram, giving you Advantage on this check. Weight: 35 lb.",
     "cost": 4,
     "currency": "gp"
   },
@@ -2121,7 +2099,7 @@
     "tags": [
       "food"
     ],
-    "notes": "One day of travel food (jerky, dried fruit, hardtack, nuts). See Malnutrition in the rules glossary. Weight: 2 lb.",
+    "notes": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" in \"Rules Glossary\" for the risks of not eating. Weight: 2 lb.",
     "cost": 5,
     "currency": "sp"
   },
@@ -2132,7 +2110,7 @@
     "tags": [
       "holy-symbol"
     ],
-    "notes": "Holy Symbol: Spellcasting Focus for Clerics and Paladins. Must be held. Weight: 2 lb.",
+    "notes": "A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic. A Cleric or Paladin can use a Holy Symbol as a Spellcasting Focus.\n\nThe table indicates whether a Holy Symbol needs to be held, worn, or borne on fabric (such as a tabard or banner) or a Shield.\n\nHoly Symbols\n\nSymbol Weight Cost\n\nAmulet (worn or held) 1 lb. 5 GP\n\nEmblem (borne on fabric or a Shield) — 5 GP\n\nReliquary (held) 2 lb. 5 GP Weight: 2 lb.",
     "cost": 5,
     "currency": "gp"
   },
@@ -2158,7 +2136,7 @@
     "tags": [
       "clothing"
     ],
-    "notes": "Garment of vocational or ceremonial significance; some events and places require particular robes. Weight: 4 lb.",
+    "notes": "A Robe has vocational or ceremonial significance. Some events and locations admit only people wearing a Robe bearing certain colors or symbols. Weight: 4 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -2169,7 +2147,7 @@
     "tags": [
       "arcane-focus"
     ],
-    "notes": "Arcane Focus: Spellcasting Focus for Sorcerers, Warlocks, and Wizards. Weight: 2 lb.",
+    "notes": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.\n\nArcane Focuses\n\nFocus Weight Cost\n\nCrystal 1 lb. 10 GP\n\nOrb 3 lb. 20 GP\n\nRod 2 lb. 10 GP\n\nStaff (also a Quarterstaff) 4 lb. 5 GP\n\nWand 1 lb. 10 GP Weight: 2 lb.",
     "cost": 10,
     "currency": "gp"
   },
@@ -2178,7 +2156,7 @@
     "name": "Rope",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Utilize action: tie a knot (DC 10 Dex (Sleight of Hand)). Burst: DC 20 Str (Athletics). Can bind a Grappled, Incapacitated, or Restrained creature; bound legs mean Restrained. Escape: DC 15 Dex (Acrobatics) as an action. Weight: 5 lb.",
+    "notes": "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check.\n\nYou can bind an unwilling creature with the Rope only if the creature has the Grappled, Incapacitated, or Restrained condition. If the creature's legs are bound, the creature has the Restrained condition until it escapes. Escaping the Rope requires the creature to make a successful DC 15 Dexterity (Acrobatics) check as an action. Weight: 5 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -2191,7 +2169,7 @@
       "waterborne",
       "ship"
     ],
-    "notes": "Large vehicle. Speed 1½ mph; crew 1; passengers 3; cargo —; AC 11; HP 50; damage threshold —. Can be carried; weighs 100 lb. Used on lakes and rivers.",
+    "notes": "Large vehicle. Speed 1½ mph; crew 1; passengers 3; cargo —; AC 11; HP 50; damage threshold —.\n\nA ship sailing against a strong wind moves at half speed. In a dead calm (no wind), waterborne ships can't move under sail and must be rowed. Keelboats and Rowboats are used on lakes and rivers. If going downstream, add the speed of the current (typically 3 miles per hour) to the speed of the vehicle. These vehicles can't be rowed against any significant current, but they can be pulled upstream by draft animals on the shores. A Rowboat can be carried and weighs 100 pounds.\n\nShip Speed Crew Passengers Cargo (Tons) AC HP Damage Threshold Cost\n\nAirship 8 mph 10 20 1 13 300 — 40,000 GP\n\nGalley 4 mph 80 — 150 15 500 20 30,000 GP\n\nKeelboat 1 mph 1 6 1/2 15 100 10 3,000 GP\n\nLongship 3 mph 40 150 10 15 300 15 10,000 GP\n\nRowboat 1½ mph 1 3 — 11 50 — 50 GP\n\nSailing Ship 2 mph 20 20 100 15 300 15 10,000 GP\n\nWarship 2½ mph 60 60 200 15 500 20 25,000 GP",
     "cost": 50,
     "currency": "gp"
   },
@@ -2202,7 +2180,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 30 lb within 1 cubic ft. Weight: 1/2 lb.",
+    "notes": "A Sack holds up to 30 pounds within 1 cubic foot. Weight: 1/2 lb.",
     "cost": 1,
     "currency": "cp"
   },
@@ -2214,7 +2192,7 @@
       "tack",
       "saddle"
     ],
-    "notes": "Required to ride an aquatic or flying mount. Includes bit, bridle, and reins. Weight: 40 lb.",
+    "notes": "A saddle comes with a bit, a bridle, reins, and any other equipment needed to use the saddle. A Military Saddle gives Advantage on any ability check you make to remain mounted. An Exotic Saddle is required for riding an aquatic or a flying mount.\n\nMounts and Other Animals\n\nItem Carrying Capacity Cost\n\nCamel 450 lb. 50 GP\n\nElephant 1,320 lb. 200 GP\n\nHorse, Draft 540 lb. 50 GP\n\nHorse, Riding 480 lb. 75 GP\n\nMastiff 195 lb. 25 GP\n\nMule 420 lb. 8 GP\n\nPony 225 lb. 30 GP\n\nWarhorse 540 lb. 400 GP\n\nTack, Harness, and Drawn Vehicles\n\nItem Weight Cost\n\nCarriage 600 lb. 100 GP\n\nCart 200 lb. 15 GP\n\nChariot 100 lb. 250 GP\n\nFeed per day 10 lb. 5 CP\n\nSaddle\n\nExotic 40 lb. 60 GP\n\nMilitary 30 lb. 20 GP\n\nRiding 25 lb. 10 GP\n\nSled 300 lb. 20 GP\n\nStabling per day — 5 SP\n\nWagon 400 lb. 35 GP Weight: 40 lb.",
     "cost": 60,
     "currency": "gp"
   },
@@ -2226,7 +2204,7 @@
       "tack",
       "saddle"
     ],
-    "notes": "Advantage on ability checks to remain mounted. Includes bit, bridle, and reins. Weight: 30 lb.",
+    "notes": "A saddle comes with a bit, a bridle, reins, and any other equipment needed to use the saddle. A Military Saddle gives Advantage on any ability check you make to remain mounted. An Exotic Saddle is required for riding an aquatic or a flying mount.\n\nMounts and Other Animals\n\nItem Carrying Capacity Cost\n\nCamel 450 lb. 50 GP\n\nElephant 1,320 lb. 200 GP\n\nHorse, Draft 540 lb. 50 GP\n\nHorse, Riding 480 lb. 75 GP\n\nMastiff 195 lb. 25 GP\n\nMule 420 lb. 8 GP\n\nPony 225 lb. 30 GP\n\nWarhorse 540 lb. 400 GP\n\nTack, Harness, and Drawn Vehicles\n\nItem Weight Cost\n\nCarriage 600 lb. 100 GP\n\nCart 200 lb. 15 GP\n\nChariot 100 lb. 250 GP\n\nFeed per day 10 lb. 5 CP\n\nSaddle\n\nExotic 40 lb. 60 GP\n\nMilitary 30 lb. 20 GP\n\nRiding 25 lb. 10 GP\n\nSled 300 lb. 20 GP\n\nStabling per day — 5 SP\n\nWagon 400 lb. 35 GP Weight: 30 lb.",
     "cost": 20,
     "currency": "gp"
   },
@@ -2238,7 +2216,7 @@
       "tack",
       "saddle"
     ],
-    "notes": "Includes bit, bridle, and reins. Weight: 25 lb.",
+    "notes": "A saddle comes with a bit, a bridle, reins, and any other equipment needed to use the saddle. A Military Saddle gives Advantage on any ability check you make to remain mounted. An Exotic Saddle is required for riding an aquatic or a flying mount.\n\nMounts and Other Animals\n\nItem Carrying Capacity Cost\n\nCamel 450 lb. 50 GP\n\nElephant 1,320 lb. 200 GP\n\nHorse, Draft 540 lb. 50 GP\n\nHorse, Riding 480 lb. 75 GP\n\nMastiff 195 lb. 25 GP\n\nMule 420 lb. 8 GP\n\nPony 225 lb. 30 GP\n\nWarhorse 540 lb. 400 GP\n\nTack, Harness, and Drawn Vehicles\n\nItem Weight Cost\n\nCarriage 600 lb. 100 GP\n\nCart 200 lb. 15 GP\n\nChariot 100 lb. 250 GP\n\nFeed per day 10 lb. 5 CP\n\nSaddle\n\nExotic 40 lb. 60 GP\n\nMilitary 30 lb. 20 GP\n\nRiding 25 lb. 10 GP\n\nSled 300 lb. 20 GP\n\nStabling per day — 5 SP\n\nWagon 400 lb. 35 GP Weight: 25 lb.",
     "cost": 10,
     "currency": "gp"
   },
@@ -2277,7 +2255,7 @@
     "tags": [
       "pack"
     ],
-    "notes": "Pack contents: Backpack, Book, Ink, Ink Pen, Lamp, 10 flasks of Oil, 10 sheets of Parchment, Tinderbox. Weight: 22 lb.",
+    "notes": "A Scholar's Pack contains the following items: Backpack, Book, Ink, Ink Pen, Lamp, 10 flasks of Oil, 10 sheets of Parchment, and Tinderbox. Weight: 22 lb.",
     "cost": 40,
     "currency": "gp"
   },
@@ -2309,7 +2287,7 @@
       "musical-instrument",
       "ability:charisma"
     ],
-    "notes": "Musical instrument (each variant is a separate proficiency). Ability: Charisma. Utilize: Play a known tune (DC 10) or improvise a song (DC 15). Weight: 1 lb.",
+    "notes": "Ability: Charisma\nWeight: Varies\nUtilize: Play a known tune (DC 10), or improvise a song (DC 15)\nVariants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)\nItem Weight: 1 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -2372,7 +2350,7 @@
     "name": "Shovel",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "In 1 hour, dig a hole 5 ft on each side in soil or similar material. Weight: 5 lb.",
+    "notes": "Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material. Weight: 5 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -2400,7 +2378,7 @@
     "name": "Signal Whistle",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Utilize action: blow it; audible up to 600 ft away. Weight: —.",
+    "notes": "When blown as a Utilize action, a Signal Whistle produces a sound that can be heard up to 600 feet away. Weight: —.",
     "cost": 5,
     "currency": "cp"
   },
@@ -2454,7 +2432,7 @@
       "artisan",
       "ability:strength"
     ],
-    "notes": "Ability: Strength. Utilize: Pry open a door or container (DC 20). Craft: Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets. Weight: 8 lb.",
+    "notes": "Ability: Strength\nWeight: 8 lb.\nUtilize: Pry open a door or container (DC 20)\nCraft: Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets",
     "cost": 20,
     "currency": "gp"
   },
@@ -2486,7 +2464,7 @@
       "magic-item",
       "spell-scroll"
     ],
-    "notes": "Magic item holding a cantrip chosen by its creator. If the spell is on your class's spell list, you can cast it with its normal casting time and no Material components. Save DC 13, attack bonus +5. The scroll disintegrates after the casting. Weight: —.",
+    "notes": "A _Spell Scroll_ (Cantrip) or _Spell Scroll_ (Level 1) is a magic item that bears the words of a cantrip or level 1 spell, respectively, determined by the scroll's creator. If the spell is on your class's spell list, you can read the scroll and cast the spell using its normal casting time and without providing any Material components.\n\nIf the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5. The scroll disintegrates when the casting is completed. Weight: —.",
     "cost": 30,
     "currency": "gp"
   },
@@ -2498,7 +2476,7 @@
       "magic-item",
       "spell-scroll"
     ],
-    "notes": "Magic item holding a level 1 spell chosen by its creator. If the spell is on your class's spell list, you can cast it with its normal casting time and no Material components. Save DC 13, attack bonus +5. The scroll disintegrates after the casting. Weight: —.",
+    "notes": "A _Spell Scroll_ (Cantrip) or _Spell Scroll_ (Level 1) is a magic item that bears the words of a cantrip or level 1 spell, respectively, determined by the scroll's creator. If the spell is on your class's spell list, you can read the scroll and cast the spell using its normal casting time and without providing any Material components.\n\nIf the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5. The scroll disintegrates when the casting is completed. Weight: —.",
     "cost": 50,
     "currency": "gp"
   },
@@ -2507,7 +2485,7 @@
     "name": "Spikes, Iron",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Bundle of 10. Utilize action: hammer one into wood, earth, or similar with a blunt object (such as a Light Hammer) to wedge a door shut or anchor a Rope or Chain. Weight: 5 lb.",
+    "notes": "Iron Spikes come in bundles of ten. As a Utilize action, you can use a blunt object, such as a Light Hammer, to hammer a spike into wood, earth, or a similar material. You can do so to jam a door shut or to then tie a Rope or Chain to the Spike. Weight: 5 lb.",
     "cost": 1,
     "currency": "gp"
   },
@@ -2534,7 +2512,7 @@
     "tags": [
       "druidic-focus"
     ],
-    "notes": "Druidic Focus: Spellcasting Focus for Druids and Rangers. Weight: —.",
+    "notes": "A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus.\n\nDruidic Focuses\n\nFocus Weight Cost\n\nSprig of mistletoe — 1 GP\n\nWooden staff (also a Quarterstaff) 4 lb. 5 GP\n\nYew wand 1 lb. 10 GP Weight: —.",
     "cost": 1,
     "currency": "gp"
   },
@@ -2543,7 +2521,7 @@
     "name": "Spyglass",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "Magnifies viewed objects to twice their size. Weight: 1 lb.",
+    "notes": "Objects viewed through a Spyglass are magnified to twice their size. Weight: 1 lb.",
     "cost": 1000,
     "currency": "gp"
   },
@@ -2554,7 +2532,7 @@
     "tags": [
       "arcane-focus"
     ],
-    "notes": "Arcane Focus: Spellcasting Focus for Sorcerers, Warlocks, and Wizards. Also counts as a Quarterstaff (Mastery: Topple). Weight: 4 lb.",
+    "notes": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.\n\nArcane Focuses\n\nFocus Weight Cost\n\nCrystal 1 lb. 10 GP\n\nOrb 3 lb. 20 GP\n\nRod 2 lb. 10 GP\n\nStaff (also a Quarterstaff) 4 lb. 5 GP\n\nWand 1 lb. 10 GP Weight: 4 lb.",
     "cost": 5,
     "currency": "gp",
     "weaponType": "Simple Melee",
@@ -2569,7 +2547,7 @@
     "name": "String",
     "category": "adventuringGear",
     "tags": [],
-    "notes": "10 ft long. Tie a knot in it as a Utilize action. Weight: —.",
+    "notes": "String is 10 feet long. You can tie a knot in it as a Utilize action. Weight: —.",
     "cost": 1,
     "currency": "sp"
   },
@@ -2595,7 +2573,7 @@
     "tags": [
       "camping"
     ],
-    "notes": "Sleeps up to two Small or Medium creatures. Weight: 20 lb.",
+    "notes": "A Tent sleeps up to two Small or Medium creatures. Weight: 20 lb.",
     "cost": 2,
     "currency": "gp"
   },
@@ -2606,7 +2584,7 @@
     "tags": [
       "ability:dexterity"
     ],
-    "notes": "Ability: Dexterity. Utilize: Pick a lock (DC 15) or disarm a trap (DC 15). Weight: 1 lb.",
+    "notes": "Ability: Dexterity\nWeight: 1 lb.\nUtilize: Pick a lock (DC 15), or disarm a trap (DC 15)",
     "cost": 25,
     "currency": "gp"
   },
@@ -2618,7 +2596,7 @@
       "gaming-set",
       "ability:wisdom"
     ],
-    "notes": "Gaming set (each variant is a separate proficiency). Ability: Wisdom. Utilize: Discern whether someone is cheating (DC 10) or win the game (DC 20). Weight: —.",
+    "notes": "Ability: Wisdom\nWeight: —\nUtilize: Discern whether someone is cheating (DC 10), or win the game (DC 20)\nVariants: Dice (1 SP), dragonchess (1 GP), playing cards (5 SP), three-dragon ante (1 GP)",
     "cost": 1,
     "currency": "gp"
   },
@@ -2629,7 +2607,7 @@
     "tags": [
       "light"
     ],
-    "notes": "Flint, fire steel, and tinder. Lighting a Candle, Lamp, Lantern, Torch, or other exposed fuel takes a Bonus Action; any other fire takes 1 minute. Weight: 1 lb.",
+    "notes": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute. Weight: 1 lb.",
     "cost": 5,
     "currency": "sp"
   },
@@ -2641,7 +2619,7 @@
       "artisan",
       "ability:dexterity"
     ],
-    "notes": "Ability: Dexterity. Utilize: Assemble a Tiny scrap item that falls apart after 1 minute (DC 20). Craft: Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox. Weight: 10 lb.",
+    "notes": "Ability: Dexterity\nWeight: 10 lb.\nUtilize: Assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20)\nCraft: Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox",
     "cost": 50,
     "currency": "gp"
   },
@@ -2652,7 +2630,7 @@
     "tags": [
       "light"
     ],
-    "notes": "Burns for 1 hour: Bright Light in a 20-ft radius and Dim Light 20 ft beyond. Can be used as a Simple Melee weapon in the Attack action, dealing 1 Fire damage on a hit. Weight: 1 lb.",
+    "notes": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage. Weight: 1 lb.",
     "cost": 1,
     "currency": "cp"
   },
@@ -2683,7 +2661,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 4 ounces. Weight: —.",
+    "notes": "A Vial holds up to 4 ounces. Weight: —.",
     "cost": 1,
     "currency": "gp"
   },
@@ -2695,7 +2673,7 @@
       "musical-instrument",
       "ability:charisma"
     ],
-    "notes": "Musical instrument (each variant is a separate proficiency). Ability: Charisma. Utilize: Play a known tune (DC 10) or improvise a song (DC 15). Weight: 1 lb.",
+    "notes": "Ability: Charisma\nWeight: Varies\nUtilize: Play a known tune (DC 10), or improvise a song (DC 15)\nVariants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)\nItem Weight: 1 lb.",
     "cost": 30,
     "currency": "gp"
   },
@@ -2718,7 +2696,7 @@
     "tags": [
       "arcane-focus"
     ],
-    "notes": "Arcane Focus: Spellcasting Focus for Sorcerers, Warlocks, and Wizards. Weight: 1 lb.",
+    "notes": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.\n\nArcane Focuses\n\nFocus Weight Cost\n\nCrystal 1 lb. 10 GP\n\nOrb 3 lb. 20 GP\n\nRod 2 lb. 10 GP\n\nStaff (also a Quarterstaff) 4 lb. 5 GP\n\nWand 1 lb. 10 GP Weight: 1 lb.",
     "cost": 10,
     "currency": "gp"
   },
@@ -2792,7 +2770,7 @@
     "tags": [
       "container"
     ],
-    "notes": "Holds up to 4 pints. See dehydration in the rules glossary. Weight: 5 lb. (full).",
+    "notes": "A Waterskin holds up to 4 pints. If you don't drink sufficient water, you risk dehydration (see \"Rules Glossary\"). Weight: 5 lb. (full).",
     "cost": 2,
     "currency": "sp"
   },
@@ -2804,7 +2782,7 @@
       "artisan",
       "ability:dexterity"
     ],
-    "notes": "Ability: Dexterity. Utilize: Mend a tear in clothing (DC 10) or sew a Tiny design (DC 10). Craft: Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler's Clothes. Weight: 5 lb.",
+    "notes": "Ability: Dexterity\nWeight: 5 lb.\nUtilize: Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)\nCraft: Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler's Clothes",
     "cost": 1,
     "currency": "gp"
   },
@@ -2858,7 +2836,7 @@
       "artisan",
       "ability:dexterity"
     ],
-    "notes": "Ability: Dexterity. Utilize: Carve a pattern in wood (DC 10). Craft: Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles. Weight: 5 lb.",
+    "notes": "Ability: Dexterity\nWeight: 5 lb.\nUtilize: Carve a pattern in wood (DC 10)\nCraft: Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles",
     "cost": 1,
     "currency": "gp"
   },
@@ -2869,7 +2847,7 @@
     "tags": [
       "druidic-focus"
     ],
-    "notes": "Druidic Focus: Spellcasting Focus for Druids and Rangers. Also counts as a Quarterstaff (Mastery: Topple). Weight: 4 lb.",
+    "notes": "A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus.\n\nDruidic Focuses\n\nFocus Weight Cost\n\nSprig of mistletoe — 1 GP\n\nWooden staff (also a Quarterstaff) 4 lb. 5 GP\n\nYew wand 1 lb. 10 GP Weight: 4 lb.",
     "cost": 5,
     "currency": "gp",
     "weaponType": "Simple Melee",
@@ -2886,7 +2864,7 @@
     "tags": [
       "druidic-focus"
     ],
-    "notes": "Druidic Focus: Spellcasting Focus for Druids and Rangers. Weight: 1 lb.",
+    "notes": "A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus.\n\nDruidic Focuses\n\nFocus Weight Cost\n\nSprig of mistletoe — 1 GP\n\nWooden staff (also a Quarterstaff) 4 lb. 5 GP\n\nYew wand 1 lb. 10 GP Weight: 1 lb.",
     "cost": 10,
     "currency": "gp"
   }
