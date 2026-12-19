@@ -8,7 +8,7 @@
 # Pinned for reproducible builds. To upgrade, bump the tag to a newer release
 # from https://github.com/tailscale/tailscale/releases and push — the watch path
 # (deploy/tailscale-gateway/**) triggers a rebuild on Railway.
-FROM tailscale/tailscale:v1.106.4
+FROM tailscale/tailscale:v1.106.6
 
 # socat bridges localhost -> mongodb.railway.internal. The tailscale image is
 # Alpine-based, so apk is available at build time.
